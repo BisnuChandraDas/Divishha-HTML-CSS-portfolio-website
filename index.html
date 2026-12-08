@@ -1,0 +1,703 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Divishha | Shopify Dropshipping Expert</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0c0b16;
+            color: white;
+            line-height: 1.6;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1150px;
+            margin: auto;
+        }
+
+        /* Navbar */
+
+        header {
+            padding: 22px 0;
+            border-bottom: 1px solid #28243b;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #b79aff;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #b79aff;
+        }
+
+        .nav-btn {
+            background: #8054e9;
+            padding: 11px 20px;
+            border-radius: 6px;
+        }
+
+        /* Hero Section */
+
+        .hero {
+            padding: 100px 0;
+            text-align: center;
+            background: radial-gradient(circle at top, #302052, #0c0b16 65%);
+        }
+
+        .tag {
+            display: inline-block;
+            border: 1px solid #7651bd;
+            color: #c9adff;
+            padding: 7px 16px;
+            border-radius: 30px;
+            font-size: 13px;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            line-height: 1.2;
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .hero h1 span {
+            color: #ad86ff;
+        }
+
+        .hero p {
+            max-width: 720px;
+            margin: 25px auto;
+            color: #c0bdcc;
+            font-size: 17px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #8758f0;
+            color: white;
+            padding: 15px 28px;
+            text-decoration: none;
+            border-radius: 7px;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        .btn:hover {
+            background: #7042d5;
+        }
+
+        .small-text {
+            color: #aaa4bb;
+            font-size: 13px;
+            margin-top: 18px;
+        }
+
+        /* Stats */
+
+        .stats {
+            padding: 35px 0;
+            background: #151322;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            text-align: center;
+            gap: 20px;
+        }
+
+        .stats h2 {
+            color: #b69aff;
+            font-size: 32px;
+        }
+
+        .stats p {
+            color: #aaa6b9;
+            font-size: 14px;
+        }
+
+        /* Common Section */
+
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-title h2 {
+            font-size: 36px;
+            margin-bottom: 12px;
+        }
+
+        .section-title span {
+            color: #ad86ff;
+        }
+
+        .section-title p {
+            color: #aaa6b9;
+        }
+
+        /* Problems */
+
+        .problem-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .problem-card {
+            background: #181627;
+            border: 1px solid #302a45;
+            padding: 28px;
+            border-radius: 12px;
+        }
+
+        .problem-card h3 {
+            margin-bottom: 12px;
+            color: #c4aaff;
+        }
+
+        .problem-card p {
+            color: #aaa6b9;
+            font-size: 14px;
+        }
+
+        /* Services */
+
+        .services {
+            background: #141220;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .service-card {
+            background: #1c192c;
+            border: 1px solid #342b4d;
+            padding: 28px;
+            border-radius: 12px;
+        }
+
+        .service-card h3 {
+            color: #c4aaff;
+            margin-bottom: 12px;
+        }
+
+        .service-card p {
+            color: #b5b0c3;
+            font-size: 14px;
+        }
+
+        /* What You Get */
+
+        .get-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+        }
+
+        .get-item {
+            background: #181627;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #302a45;
+        }
+
+        .get-item h3 {
+            font-size: 16px;
+            color: #c4aaff;
+            margin-bottom: 5px;
+        }
+
+        .get-item p {
+            font-size: 14px;
+            color: #aaa6b9;
+        }
+
+        /* Support */
+
+        .support {
+            background: linear-gradient(120deg, #261a45, #171326);
+            text-align: center;
+            border-top: 1px solid #38285b;
+            border-bottom: 1px solid #38285b;
+        }
+
+        .support h2 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .support p {
+            color: #c5bfd2;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        /* Bonus */
+
+        .bonus {
+            background: #171426;
+            text-align: center;
+        }
+
+        .bonus-box {
+            max-width: 750px;
+            margin: auto;
+            padding: 40px;
+            border: 1px solid #8b63e9;
+            border-radius: 15px;
+            background: #211936;
+        }
+
+        .bonus-box h2 {
+            color: #c5aaff;
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .bonus-box p {
+            color: #c4bfd0;
+        }
+
+        /* Final CTA */
+
+        .final-cta {
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .final-cta h2 {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .final-cta p {
+            color: #aaa6b9;
+            max-width: 650px;
+            margin: auto;
+        }
+
+        /* Footer */
+
+        footer {
+            background: #090812;
+            padding: 30px 0;
+            text-align: center;
+            border-top: 1px solid #28243b;
+        }
+
+        footer p {
+            color: #aaa6b9;
+            font-size: 13px;
+        }
+
+        /* Responsive Design */
+
+        @media (max-width: 768px) {
+
+            .hero {
+                padding: 75px 0;
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+
+            .hero p {
+                font-size: 15px;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .problem-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .service-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .get-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title h2 {
+                font-size: 29px;
+            }
+
+            .support h2,
+            .final-cta h2 {
+                font-size: 30px;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 7px;
+                font-size: 12px;
+            }
+
+            .bonus-box {
+                padding: 25px;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .logo {
+                font-size: 23px;
+            }
+
+            nav a {
+                margin: 0 4px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">DIVISHHA.</div>
+
+                <div>
+                    <a href="#home">Home</a>
+                    <a href="#services">Services</a>
+                    <a href="#about">About</a>
+                    <a href="#contact" class="nav-btn">Get Started</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+
+    <section class="hero" id="home">
+        <div class="container">
+
+            <div class="tag">
+                Shopify Dropshipping Expert | 8 Years Experience
+            </div>
+
+            <h1>
+                Is Shopify Dropshipping Dead in 2026?
+                <span>Absolutely NOT.</span>
+            </h1>
+
+            <p>
+                Every day people fail in dropshipping because of slow stores,
+                random products, and outdated YouTube advice.
+                Dropshipping still works, but only when the foundation
+                is built right.
+            </p>
+
+            <a href="#contact" class="btn">
+                Build My Shopify Store
+            </a>
+
+            <div class="small-text">
+                Professional Store Setup | Product Research | Lifetime Support
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Statistics -->
+
+    <div class="stats">
+        <div class="container">
+            <div class="stats-grid">
+
+                <div>
+                    <h2>8+</h2>
+                    <p>Years of Experience</p>
+                </div>
+
+                <div>
+                    <h2>1000s</h2>
+                    <p>Beginners Helped</p>
+                </div>
+
+                <div>
+                    <h2>$10-15K</h2>
+                    <p>Reported First-Month Store Results</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Problems Section -->
+
+    <section>
+        <div class="container">
+
+            <div class="section-title">
+                <h2>Why Most Dropshipping Stores <span>Fail</span></h2>
+                <p>Starting a store is easy. Building it correctly is what matters.</p>
+            </div>
+
+            <div class="problem-grid">
+
+                <div class="problem-card">
+                    <h3>Slow Website</h3>
+                    <p>
+                        A slow-loading store creates a poor shopping
+                        experience and can make customers leave.
+                    </p>
+                </div>
+
+                <div class="problem-card">
+                    <h3>Random Products</h3>
+                    <p>
+                        Choosing products without proper research
+                        makes it difficult to find the right audience.
+                    </p>
+                </div>
+
+                <div class="problem-card">
+                    <h3>Outdated Strategies</h3>
+                    <p>
+                        Old strategies and poor store foundations
+                        can prevent your business from competing.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+
+    <section class="services" id="services">
+        <div class="container">
+
+            <div class="section-title">
+                <h2>What Makes My <span>Shopify Stores Different?</span></h2>
+                <p>I don't build generic stores. I build stores with a proper foundation.</p>
+            </div>
+
+            <div class="service-grid">
+
+                <div class="service-card">
+                    <h3>Tested Winning Products</h3>
+                    <p>
+                        Product research to identify promising products
+                        and potential market opportunities.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Conversion-Focused Design</h3>
+                    <p>
+                        Clean, professional layouts designed to
+                        build trust and improve the shopping experience.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Premium Theme & Speed</h3>
+                    <p>
+                        Premium theme setup with speed-focused
+                        optimization for a smooth experience.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Private Supplier Setup</h3>
+                    <p>
+                        Supplier setup to help establish a more
+                        reliable product fulfillment process.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Sales & Trust Apps</h3>
+                    <p>
+                        Essential apps and store features to help
+                        customers shop with confidence.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Secret Store Tweaks</h3>
+                    <p>
+                        Small but useful store improvements that
+                        many beginners often overlook.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- What You Get -->
+
+    <section id="about">
+        <div class="container">
+
+            <div class="section-title">
+                <h2>What You <span>Get</span></h2>
+                <p>Everything you need to launch your Shopify dropshipping store.</p>
+            </div>
+
+            <div class="get-grid">
+
+                <div class="get-item">
+                    <h3>01. Branded Shopify Store</h3>
+                    <p>A professional and customized online store.</p>
+                </div>
+
+                <div class="get-item">
+                    <h3>02. Product & Niche Research</h3>
+                    <p>Research to help you choose a suitable niche and products.</p>
+                </div>
+
+                <div class="get-item">
+                    <h3>03. Sales & Trust-Building Apps</h3>
+                    <p>Essential apps to improve store functionality.</p>
+                </div>
+
+                <div class="get-item">
+                    <h3>04. Complete Page Setup</h3>
+                    <p>About, Contact, Tracking and Policy pages.</p>
+                </div>
+
+                <div class="get-item">
+                    <h3>05. Speed-Focused Setup</h3>
+                    <p>Optimization for better website performance.</p>
+                </div>
+
+                <div class="get-item">
+                    <h3>06. Personalized Lifetime Support</h3>
+                    <p>Guidance and support with personal Zoom calls.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Section -->
+
+    <section class="support">
+        <div class="container">
+
+            <h2>You're Not Building Alone.</h2>
+
+            <p>
+                My support doesn't end after your store is delivered.
+                Get personalized lifetime guidance, Zoom calls,
+                and help to understand your dropshipping journey.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- Bonus Section -->
+
+    <section class="bonus">
+        <div class="container">
+
+            <div class="bonus-box">
+
+                <h2>FREE BONUS INCLUDED</h2>
+
+                <p>
+                    Get beginner-friendly dropshipping guides
+                    and launch strategies completely FREE
+                    with your Shopify store.
+                </p>
+
+                <a href="#contact" class="btn">
+                    Claim Your Free Bonus
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+
+    <section class="final-cta" id="contact">
+        <div class="container">
+
+            <h2>Ready to Build Your Shopify Store?</h2>
+
+            <p>
+                Stop guessing. Start with the right foundation.
+                Let's build a professional Shopify dropshipping
+                store for your business.
+            </p>
+
+            <a href="https://www.fiverr.com/" target="_blank" class="btn">
+                Get Started Today
+            </a>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+        <div class="container">
+            <p>
+                © 2026 Divishha. All Rights Reserved.
+                Shopify Dropshipping Expert.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
